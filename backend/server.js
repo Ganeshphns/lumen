@@ -5,7 +5,7 @@ const mongoose = require("mongoose");
 const cors = require("cors");
 const authRouter = require("./routes/auth/auth-routes");
 const planRoutes = require("./routes/admin/planRoutes")
-
+const subscriptionRoutes= require('./routes/user/user-routes')
 
 
 
@@ -42,7 +42,8 @@ app.use(
 app.use(cookieParser());
 app.use(express.json());
 app.use("/api/auth", authRouter);
-
+app.use("/api/plans", planRoutes  );
+app.use('/api/subscriptions', subscriptionRoutes);
 
 
 

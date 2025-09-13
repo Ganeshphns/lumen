@@ -10,8 +10,8 @@ const {
 const router = express.Router();
 
 // Add admin authentication middleware where needed
-router.post('/', createPlan);       // Admin: add plan
-router.get('/', getPlans);          // All: view all plans
+router.post('/newplan', createPlan);       // Admin: add plan
+router.get('/getplans', getPlans);          // All: view all plans
 router.get('/:id', getPlanById);    // All: view single plan
 router.put('/:id', updatePlan);     // Admin: edit plan
 router.delete('/:id', deletePlan);  // Admin: delete plan
